@@ -1,7 +1,7 @@
 # Welcome to the G-YOC wiki!
 
 ## Front-End 
-* JS : [Angular 5](https://angular.io/)
+* JS : [Angular 6](https://angular.io/)
 * CSS : [Bulma](https://bulma.io/)
 
 ## Back-End
